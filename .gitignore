@@ -1,0 +1,6 @@
+node_modules/
+playwright-report/
+test-results/
+__screenshots__/
+__image_snapshots__/
+npm-debug.log

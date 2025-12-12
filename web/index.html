@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Playwright Visual Testing Demo</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Product Catalog</h1>
+      <button id="toggle-grid">Toggle Grid</button>
+    </header>
+    <main>
+      <section class="products">
+        <article class="card">
+          <h2>Product A</h2>
+          <p>Best product A does many things.</p>
+        </article>
+        <article class="card">
+          <h2>Product B</h2>
+          <p>Reliable product B for everyday use.</p>
+        </article>
+        <article class="card">
+          <h2>Product C</h2>
+          <p>Affordable product C for tight budgets.</p>
+        </article>
+      </section>
+    </main>
+    <script>
+      document.getElementById('toggle-grid').addEventListener('click', () => {
+        document.querySelector('.products').classList.toggle('grid');
+      });
+    </script>
+  </body>
+</html>

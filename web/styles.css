@@ -1,0 +1,15 @@
+:root{
+  --bg: #f6f8fa;
+  --card: #fff;
+  --accent: #2563eb;
+}
+*{box-sizing:border-box}
+body{font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:var(--bg);color:#0f172a}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px;background:linear-gradient(90deg,#ffffffcc, #f0f4ff);box-shadow:0 1px 0 rgba(0,0,0,0.05)}
+header h1{margin:0;font-size:20px}
+header button{padding:8px 12px;background:var(--accent);color:white;border:0;border-radius:6px;cursor:pointer}
+.products{display:flex;gap:16px;padding:24px;max-width:1000px;margin:0 auto}
+.products.grid{flex-wrap:wrap}
+.card{background:var(--card);padding:16px;border-radius:8px;box-shadow:0 6px 18px rgba(3,7,18,0.06);flex:1;min-width:200px}
+.card h2{margin:0 0 8px 0;font-size:18px}
+.card p{margin:0;color:#334155}
